@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 import AddNote from './components/AddNote'
+import NoteCatalog from './components/NoteCatalog';
 
 function App() {
 
@@ -26,6 +27,7 @@ function App() {
       <div className='page'>
         <div className='container'>
           <AddNote notes={notes} set_note={set_note}/>
+          <NoteCatalog notes={notes} set_note={set_note}/>
         </div>
       </div>
     </>
