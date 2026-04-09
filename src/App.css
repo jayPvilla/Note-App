@@ -1,4 +1,10 @@
 .container {
+    display: flex;
+    flex-direction: row;
+    max-width: 1000vw;
+    gap: 15px;
+}
+.container-card{
     background: rgba(255, 255, 255, 0.2);
     backdrop-filter: blur(15px);
     border: 1px solid rgba(255, 255, 255, 0.3);
@@ -6,10 +12,12 @@
     border-radius: 20px;
     display: flex;
     flex-direction: column;
-    max-width: 1000px;
     color: #fff5d1;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
     gap: 15px;
+}
+#add-note-container {
+    max-width: 1000px;
 }
 header {
   display: flex;
