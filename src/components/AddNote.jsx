@@ -36,7 +36,7 @@ const AddNote = ({ notes, set_note }) => {
     return (
         <div className='container-card' id='add-note-container'>
             <header>
-                <i className="fa-solid fa-pen-to-square icon" />
+                <i className="fa-regular fa-note-sticky icon" />
                 <h1>ADD NOTE</h1>
             </header>
             
