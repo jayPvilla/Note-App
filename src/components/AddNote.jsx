@@ -4,13 +4,13 @@ const AddNote = ({ notes, set_note }) => {
     const [note_content, set_content] = useState("");
     const [note_title, set_title] = useState("");
     // 1. Add state for the selected color (defaulting to the first color)
-    const [selectedColor, set_note_color] = useState('#ff4d4d');
+    const [selectedColor, set_note_color] = useState('#7b6825');
 
     const colors = [
-        { name: 'Red', hex: '#83affa' },
-        { name: 'Blue', hex: '#fdf98b' },
-        { name: 'Green', hex: '#f39ef7' },
-        { name: 'Purple', hex: '#fba990' } // Added a fourth for more "aesthetic" variety
+        { name: 'color1', hex: '#fada83' },
+        { name: 'color2', hex: '#fdf98b' },
+        { name: 'color3', hex: '#cfcfcf' },
+        { name: 'color4', hex: '#fba990' }
     ];
 
     function add_note() {
@@ -21,9 +21,16 @@ const AddNote = ({ notes, set_note }) => {
             id: (recent_id + 1).toString(),
             title: note_title,
             content: note_content,
-            color: selectedColor, // 2. Save the color to the note object
+            color: selectedColor,
+            // Formats to "April 11 2026" (removes the default comma)
+            date: new Date().toLocaleDateString('en-US', {
+                month: 'long',
+                day: '2-digit',
+                year: 'numeric'
+            }).replace(',', ''), 
             status: "Pending"
         };
+
 
         const updatednote = [...notes, new_note];
 
