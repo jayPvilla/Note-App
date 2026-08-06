@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  my-new-postgres:
+    image: postgres:latest
+    container_name: my-new-postgres
+    environment:
+      POSTGRES_USER: note_app
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: note_app
+    ports:
+      - "5433:5432"
+    volumes:
+      - pg_compose_data:/var/lib/postgresql
+    restart: always
+
+volumes:
+  pg_compose_data:
+
